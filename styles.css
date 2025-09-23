@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+}
+
+.header {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(214, 214, 214);
+    text-align: center;
+    height: 50px;
+    margin: 0;
+    }
+
+    .header h1 {
+        margin: 0;
+    }
+
+.feed {
+    text-align: center;
+}
+
+.first-photo {
+    background-color: rgb(214, 214, 214);
+    position: absolute;
+    top: 100px;
+    left: 500px;
+}
+
+.first-photo h2{
+    display: flex;
+}
+
+.second-photo {
+    background-color: rgb(214, 214, 214);
+    position: absolute;
+    top: 1300px;
+    left: 500px;
+}
+
+.third-photo {
+    background-color: rgb(214, 214, 214);
+    position: absolute;
+    top: 2500px;
+    left: 500px;
+}
+
+.fourth-photo {
+    background-color: rgb(214, 214, 214);
+    position: absolute;
+    top: 3700px;
+    left: 500px;
+}
